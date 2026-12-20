@@ -2,16 +2,128 @@
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ARUK Calendar</title>
-  <meta http-equiv="refresh" content="0; url=./index.html.html">
-  <script>location.replace('./index.html.html');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>تقویم آراک | ARUK Calendar — تقویم فارسی آفلاین با شیفت و فال حافظ</title>
+  <meta name="description" content="تقویم آراک (ARUK Calendar) تقویم فارسی آفلاین با پشتیبانی شمسی، میلادی و قمری. ثبت شیفت کاری، خاطرات، امتحان، ساعت جهانی و فال حافظ — رایگان و بدون نیاز به اینترنت.">
+  <meta name="keywords" content="تقویم آراک, تقویم آراک آنلاین, ARUK Calendar, تقویم فارسی, تقویم شمسی, برنامه شیفت کاری, فال حافظ, تقویم آفلاین">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://baslwaryw-rgb.github.io/aruk-calendar/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:title" content="تقویم آراک | ARUK Calendar">
+  <meta property="og:description" content="تقویم فارسی آفلاین با شیفت کاری، خاطرات، امتحان و فال حافظ">
+  <meta property="og:url" content="https://baslwaryw-rgb.github.io/aruk-calendar/">
+  <meta name="theme-color" content="#0d1524">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "تقویم آراک",
+    "alternateName": "ARUK Calendar",
+    "url": "https://baslwaryw-rgb.github.io/aruk-calendar/",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "fa",
+    "description": "تقویم فارسی آفلاین با شیفت کاری، خاطرات، امتحان، ساعت جهانی و فال حافظ",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "IRR"
+    }
+  }
+  </script>
   <style>
-    body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:Tahoma,sans-serif;background:#070c16;color:#e6d0a0}
-    a{color:#e6d0a0}
+    :root{
+      --bg:#070c16;--surface:#0d1524;--surface2:#131e30;--text:#f2f5fa;
+      --muted:#8b9cb3;--line:#243247;--gold:#c9ad78;--gold2:#e6d0a0;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;min-height:100vh;font-family:"Vazirmatn",Tahoma,sans-serif;color:var(--text);
+      background:radial-gradient(ellipse 90% 55% at 95% -15%,#3d527855 0,transparent 48%),var(--bg);
+      line-height:1.9;
+    }
+    .wrap{max-width:760px;margin:0 auto;padding:40px 18px 64px}
+    .brand{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+    .logo{
+      width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+      font-weight:900;font-size:22px;color:#182033;
+      background:linear-gradient(145deg,#e1c99b,#9b7b4e);
+      box-shadow:0 10px 28px #c5a87340;
+    }
+    .brand h1{margin:0;font-size:18px;letter-spacing:.08em;color:var(--gold2)}
+    .brand p{margin:2px 0 0;font-size:12px;color:var(--muted)}
+    .hero{
+      padding:28px 24px;border-radius:26px;border:1px solid #4a5a72;margin-bottom:16px;
+      background:linear-gradient(130deg,#24364f 0%,#182638 55%,#2e2a38 100%);
+      box-shadow:0 20px 50px #02060f80;
+    }
+    .hero h2{margin:8px 0 12px;font-size:clamp(24px,5vw,32px);line-height:1.45}
+    .hero p{margin:0;color:#c5d0e0;font-size:14px}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;min-height:48px;
+      padding:12px 18px;border-radius:14px;text-decoration:none;font-weight:700;font-size:14px;
+    }
+    .btn-primary{background:linear-gradient(135deg,#e1c99b,#c5a873);color:#1a1b20}
+    .btn-secondary{background:var(--surface2);color:var(--text);border:1px solid var(--line)}
+    .card{
+      padding:20px;border-radius:20px;margin-bottom:12px;
+      background:linear-gradient(165deg,var(--surface),var(--surface2));border:1px solid var(--line);
+    }
+    .card h3{margin:0 0 8px;font-size:16px;color:var(--gold2)}
+    .card p,.card li{margin:0;font-size:13px;color:var(--muted)}
+    .card ul{margin:0;padding:0 18px 0 0}
+    .card li{margin:6px 0}
+    .foot{text-align:center;font-size:12px;color:var(--muted);margin-top:24px}
   </style>
 </head>
 <body>
-  <p>در حال باز کردن ARUK Calendar… <a href="./index.html.html">ورود مستقیم</a></p>
+  <main class="wrap">
+    <header class="brand">
+      <div class="logo" aria-hidden="true">A</div>
+      <div>
+        <h1>تقویم آراک</h1>
+        <p>ARUK Calendar · تقویم فارسی آفلاین</p>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div style="font-size:12px;color:var(--gold2)">تقویم آراک آنلاین</div>
+      <h2>تقویم فارسی هوشمند برای برنامه‌ریزی روزمره</h2>
+      <p>
+        تقویم آراک یک وب‌اپ رایگان و آفلاین است برای مدیریت تاریخ‌های شمسی، میلادی و قمری.
+        می‌توانی شیفت کاری ثبت کنی، خاطره و امتحان بنویسی، ساعت جهانی ببینی و فال حافظ بگیری.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./index.html.html">ورود به تقویم آراک</a>
+        <a class="btn btn-secondary" href="https://github.com/baslwaryw-rgb/aruk-calendar" rel="noopener">مخزن GitHub</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>امکانات تقویم آراک</h3>
+      <ul>
+        <li>تقویم شمسی، میلادی و قمری</li>
+        <li>ثبت برنامه شیفت کاری (روز، عصر، شب، تعطیل)</li>
+        <li>خاطرات، امتحان‌ها و شمارش معکوس</li>
+        <li>ساعت جهانی و تبدیل تاریخ</li>
+        <li>فال حافظ آفلاین</li>
+        <li>ذخیره اطلاعات فقط روی دستگاه خودت</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h3>چرا تقویم آراک؟</h3>
+      <p>
+        اگر دنبال یک تقویم فارسی ساده، سریع و بدون وابستگی به اینترنت هستی،
+        تقویم آراک برای گوشی و کامپیوتر طراحی شده و نیازی به نصب برنامه جداگانه ندارد.
+      </p>
+    </section>
+
+    <p class="foot">تقویم آراک · ARUK Calendar · استفاده رایگان</p>
+  </main>
 </body>
 </html>
